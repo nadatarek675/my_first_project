@@ -1,0 +1,57 @@
+body {
+    font-family: "Tahoma", sans-serif;
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+.navbar {
+background-color: #1e3c72;
+}
+.navbar a {
+color: white !important;
+font-weight: bold;
+}
+footer {
+background: #1e3c72;
+color: white;
+padding: 15px;
+text-align: center;
+margin-top: 50px;
+}
+h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+.message-box {
+    background: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    position: relative;
+    transition: 0.3s;
+}
+.message-box:hover {
+    background-color: #f1f8ff;
+}
+.message-title {
+    font-weight: bold;
+    color: #3498db;
+}
+.message-content {
+    color: #555;
+    margin: 5px 0;
+}
+.message-date {
+    font-size: 0.9em;
+    color: #888;
+}
+.new-badge {
+    background: #e74c3c;
+    color: white;
+    font-size: 0.8em;
+    padding: 3px 8px;
+    border-radius: 20px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+}

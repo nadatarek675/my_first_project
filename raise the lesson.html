@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>رسائل المدرس</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- <link rel="stylesheet" href="bootstrap-4.4.1-dist/css/bootstrap.min.css"> -->
+<!-- <script src="bootstrap-4.4.1-dist/js/bootstrap.min.js"></script> -->
+<link rel="stylesheet" href="bootstrap-5.1.3-dist/css/bootstrap.min.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/raise the lesson.css">
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="login.html">تسجيل الدخول  </a>
+    
+            <a class="navbar-brand" href="index.html">📘 بوابة المدرسين</a>
+    
+            <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+  <div class="container">
+    <div class="header">
+      <h1>رفع الحصص</h1>
+      <div class="note">رفع ملفات الدروس: PDF / PPTX / DOCX / MP4 / ZIP</div>
+    </div>
+
+    <div class="card">
+      <form id="lessonForm" autocomplete="off">
+        <div class="row">
+          <div class="col col-2">
+            <label for="classSelect">الصف / الفئة</label>
+            <select id="classSelect" name="class" required>
+              <option value="">اختر الصف</option>
+              <option>الصف الأول</option>
+              <option>الصف الثاني</option>
+              <option>الصف الثالث</option>
+              <option>الصف الرابع</option>
+            </select>
+          </div>
+
+          <div class="col">
+            <label for="subject">المادة</label>
+            <input id="subject" name="subject" type="text" placeholder="مثال: رياضيات" required>
+          </div>
+
+          <div class="col col-2">
+            <label for="lessonDate">التاريخ</label>
+            <input id="lessonDate" name="date" type="date" required>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label for="title">عنوان الدرس</label>
+            <input id="title" name="title" type="text" placeholder="مثال: درس الكسور" required>
+          </div>
+
+          <div class="col col-2">
+            <label for="visibility">ظهور للطلاب</label>
+            <select id="visibility" name="visibility">
+              <option value="1">مرئي</option>
+              <option value="0">خاص (للمعلمين فقط)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="row">
+          <div style="flex:1">
+            <label for="description">وصف مختصر</label>
+            <textarea id="description" name="description" placeholder="ملاحظات عن الدرس، الواجبات، أو روابط مساعدة"></textarea>
+          </div>
+        </div>
+
+        <div class="row">
+          <div style="flex:1">
+            <label>رفع الملفات</label>
+            <div id="dropArea" class="drop-area" tabindex="0">
+              <p>اسحب وأفلت الملفات هنا أو اضغط للاختيار</p>
+              <p style="margin-top:8px;font-size:13px;color:var(--muted)">أقصى حجم للملف: 200MB لكل ملف</p>
+              <input id="fileInput" type="file" multiple style="display:none" accept=".pdf,.doc,.docx,.ppt,.pptx,.mp4,.zip,.rar"/>
+            </div>
+
+            <div id="filesList" class="files-list" aria-live="polite"></div>
+          </div>
+        </div>
+
+        <div class="footer-actions">
+          <button type="button" id="clearBtn" class="btn secondary">مسح الملفات</button>
+          <button type="submit" id="uploadBtn" class="btn">رفع الدرس</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+  <!-- // مسموح به -->
+  <!-- Footer -->
+<footer>
+    <p>© 2025 بوابة المدرسين - جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="bootstrap-5.1.3-dist/js/bootstrap.min.js"></script>
+<script src="js/raise the lesson.js"></script>
+</body>
+</html>
